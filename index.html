@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Smart To-Do List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <div class="top-bar">
+      <h1>📝 Smart To-Do List</h1>
+      <p id="date-time"></p>
+    </div>
+
+    <div class="input-group">
+      <input type="text" id="task-input" placeholder="Enter your task (e.g., Go to college)" />
+      <input type="time" id="task-time" />
+      <button onclick="addTask()">Add</button>
+    </div>
+
+    <ul id="task-list"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
